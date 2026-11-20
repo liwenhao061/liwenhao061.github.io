@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="Connected vehicle and digital twin">
+  <defs>
+    <g id="car" stroke-width="5" stroke-linejoin="round">
+      <path d="M5 56V42Q5 34 16 32L32 29L48 9Q53 4 60 4H88Q94 4 99 10L114 30L133 36Q139 38 139 46V56Z"/>
+      <circle cx="33" cy="55" r="10"/>
+      <circle cx="111" cy="55" r="10"/>
+    </g>
+  </defs>
+  <rect width="480" height="270" fill="#f7f9fb"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M134 99Q219 30 319 91M303 91H319L315 75" stroke="#2c6aa0"/>
+    <path d="M346 180Q256 246 162 189M178 188L162 189L167 205" stroke="#e03e87"/>
+  </g>
+  <use href="#car" x="46" y="107" fill="#d7e2ed" stroke="#2c6aa0"/>
+  <use href="#car" x="292" y="107" fill="none" stroke="#2c6aa0" stroke-dasharray="7 4"/>
+</svg>
