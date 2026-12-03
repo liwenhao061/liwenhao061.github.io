@@ -49,4 +49,4 @@ My research centers on intelligent transportation systems, traffic modeling, tra
 
 - Reviewer for journals including *Transportation Research Part E*, *Transportation Research Part D*, *Journal of Transport Geography*, *IEEE Transactions on Intelligent Transportation Systems*, *IEEE ITS Magazine*, *Transportation Research Record*, *IET Intelligent Transport Systems*, and *Multimodal Transportation*.
 - Member, China Society of Automotive Engineers (China-SAE).
-- Student Member, IEEE.
+- Member, IEEE.
