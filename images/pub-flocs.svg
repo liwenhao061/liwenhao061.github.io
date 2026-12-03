@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="Federated learning among connected vehicles">
+  <defs>
+    <g id="vehicle">
+      <path d="M3 29V20L15 17L23 6H47L57 17L67 20V29Z" fill="#d7e2ed" stroke="#2c6aa0" stroke-width="4" stroke-linejoin="round"/>
+      <g fill="#2c6aa0"><circle cx="17" cy="30" r="6"/><circle cx="52" cy="30" r="6"/></g>
+    </g>
+  </defs>
+  <rect width="480" height="270" fill="#f7f9fb"/>
+  <g fill="none" stroke="#2c6aa0" stroke-width="4" stroke-dasharray="8 6">
+    <path d="M81 184L216 105M240 184V105M399 184L264 105"/>
+  </g>
+  <g fill="#d7e2ed" stroke="#2c6aa0" stroke-width="4">
+    <rect x="193" y="44" width="94" height="27" rx="5"/>
+    <rect x="193" y="77" width="94" height="27" rx="5"/>
+  </g>
+  <g fill="#e03e87"><circle cx="207" cy="58" r="4"/><circle cx="207" cy="91" r="4"/></g>
+  <use href="#vehicle" x="46" y="183"/>
+  <use href="#vehicle" x="205" y="183"/>
+  <use href="#vehicle" x="364" y="183"/>
+</svg>

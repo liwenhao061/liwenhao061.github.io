@@ -1,4 +1,6 @@
 news:
+  - date: "2026.12"
+    text: "Our paper <strong>FLOCS: Stability-Assured Federated Learning Control for Intelligent Connected Vehicle Systems</strong> is now available online in <em>IEEE Transactions on Vehicular Technology</em>."
   - date: "2026.11"
     text: "Our paper on <strong>causal digital twins for fault and attack diagnosis and self-healing in intelligent connected vehicles</strong> is now available online in the <em>IEEE Internet of Things Journal</em>."
   - date: "2026.07"
@@ -15,6 +17,14 @@ news:
     text: "Presented work on multisensory information processing and lane change decisions at the <strong>TRB 104th Annual Meeting</strong>."
 
 selected_publications:
+  - title: "FLOCS: Stability-Assured Federated Learning Control for Intelligent Connected Vehicle Systems"
+    url: "https://ieeexplore.ieee.org/document/11821021"
+    authors: "Jiaming Pei, Minxi Feng, Anwer Al-Dulaimi, <strong><u>Wenhao Li</u></strong>*, Shahid Mumtaz"
+    venue: "IEEE Transactions on Vehicular Technology, online, 2026"
+    badge: "IEEE TVT"
+    image: "/images/pub-flocs.svg"
+    image_alt: "Three connected vehicles exchanging model updates with a federated learning server"
+    doi: "https://doi.org/10.1109/TVT.2026.3758882"
   - title: "Causal Digital Twins for Fault and Attack Diagnosis and Self-Healing in Intelligent Connected Vehicles"
     url: "https://ieeexplore.ieee.org/document/11755000"
     authors: "<strong><u>Wenhao Li</u></strong>, Yicai Zhang, Amal K. Alkhalifa, Theyazn H. H. Aldhyani, Hasan J. Alyamani, Yanzhi Pang"
